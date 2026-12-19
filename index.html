@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102735">
+<meta name="description" content="الملف المهني لحسام الدين مصطفى — البرمجة، الدراسات العليا، المحاسبة، التحليل المالي وأتمتة الأعمال.">
+<title>حسام الدين مصطفى | الملف المهني</title>
+<style>
+:root{--ink:#102735;--navy:#102c3a;--muted:#526774;--light:#f5f7f8;--paper:#fff;--line:#dce5e8;--accent:#087f79;--teal:#a9e6db;--radius:24px;--max:1184px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:98px}
+body{margin:0;font-family:"Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.8;font-size:16px}
+a{color:inherit;text-decoration:none}
+button,summary{font:inherit;cursor:pointer}
+img{max-width:100%;display:block}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #14a99e;outline-offset:4px}
+::selection{background:#a9e6db;color:#102735}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:36px}
+.site-header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(18px)}
+.header-inner{height:78px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.mark{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--navy);color:white;font-weight:750;letter-spacing:-1.5px;direction:ltr;font-size:16px}
+.brand strong{display:block;line-height:1.45;font-weight:750;font-size:1rem}
+.brand small{font-size:.76rem;color:var(--muted);letter-spacing:.06em;direction:ltr;display:block;font-weight:600;line-height:1.6}
+nav{display:flex;align-items:center;gap:28px;color:#425765;font-size:.92rem;font-weight:600}
+nav a{padding-block:8px;white-space:nowrap}
+nav a:hover,nav a.active{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 22px;border-radius:10px;border:1px solid transparent;line-height:1.6;font-weight:700;font-size:.92rem;transition:background .2s,transform .2s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn-dark{background:var(--navy);color:white}
+.btn-dark:hover{background:#1e4656}
+.btn-outline{background:white;color:var(--ink);border-color:#ccd9de}
+.btn-outline:hover{background:#edf4f4}
+.btn-teal{background:var(--accent);color:#fff}
+.btn-teal:hover{background:#056f69}
+#menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;width:44px;height:44px;font-size:24px}
+.hero{padding:70px 0 54px;background:linear-gradient(125deg,#f7faf9 0%,#fff 48%,#f1f5f6 100%)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:62px;align-items:center}
+.eyebrow{display:flex;align-items:center;gap:10px;color:var(--accent);font-weight:750;font-size:.91rem;margin-bottom:12px}
+.eyebrow:before{content:"";height:2px;width:28px;background:var(--accent)}
+.hero h1{font-size:clamp(2.7rem,5.1vw,4.35rem);letter-spacing:-.065em;line-height:1.28;margin:0 0 19px;font-weight:790}
+.hero h1 span{color:var(--accent)}
+.hero .lead{max-width:600px;font-size:clamp(1.05rem,1.65vw,1.25rem);line-height:1.95;color:#435a67;margin:0 0 28px}
+.hero-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.hero-visual{height:470px;border-radius:25px;overflow:hidden;background:#192f3a;position:relative;box-shadow:0 27px 60px rgba(23,50,65,.13)}
+.hero-photo{position:absolute;inset:0;background:#24373e url('office.jpg') center/cover no-repeat}
+.hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,24,32,.82),rgba(7,24,32,.02) 64%);pointer-events:none}
+.visual-caption{position:absolute;bottom:26px;right:25px;left:25px;z-index:2;color:white}
+.visual-caption strong{display:block;font-size:1.45rem;letter-spacing:-.035em;line-height:1.6}
+.visual-caption span{font-size:.87rem;color:#d5e7e9}
+.visual-label{position:absolute;z-index:2;top:18px;left:18px;color:#fff;padding:7px 12px;background:rgba(13,39,48,.82);border:1px solid #ffffff35;backdrop-filter:blur(9px);border-radius:7px;font-size:.76rem}
+.focus-strip{display:grid;grid-template-columns:repeat(3,1fr);margin-top:43px;border-top:1px solid var(--line);padding-top:24px;gap:20px}
+.focus-strip div{padding-inline-start:20px;border-inline-start:2px solid #b1dcd6;line-height:1.55}
+.focus-strip strong{display:block;font-size:1rem}
+.focus-strip span{font-size:.86rem;color:var(--muted)}
+section{padding:78px 0}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:36px}
+.section-heading h2,.about h2,.contact h2{font-size:clamp(1.9rem,3.2vw,2.85rem);letter-spacing:-.045em;line-height:1.4;margin:0;font-weight:780}
+.section-heading p{max-width:450px;color:var(--muted);margin:0;line-height:1.75}
+.about{padding-top:78px}
+.about-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:62px;align-items:start}
+.about-copy{font-size:1.08rem;color:#3f5665;line-height:2.03}
+.about-copy p{margin:0 0 18px}
+.about-copy p:last-child{margin:0}
+.about-copy strong{color:var(--ink)}
+.expertise{background:var(--light)}
+.expertise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.expertise-card{padding:26px 25px 30px;background:#fff;border:1px solid var(--line);border-radius:18px;min-height:250px;position:relative}
+.icon{display:grid;place-items:center;width:47px;height:47px;background:#e2f5f0;color:var(--accent);border-radius:14px;margin-bottom:22px;font-size:1.4rem;font-weight:750;line-height:1}
+.expertise-card h3{font-size:1.27rem;letter-spacing:-.025em;margin:0 0 8px;line-height:1.7}
+.expertise-card p{color:var(--muted);margin:0;line-height:1.85;font-size:.98rem}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;direction:ltr;justify-content:flex-end}
+.skills span{background:#edf3f4;color:#405963;border-radius:6px;font-size:.78rem;padding:4px 9px;font-weight:600;line-height:1.6}
+.projects-grid{display:grid;grid-template-columns:1.13fr .87fr;gap:18px}
+.project{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:white;display:flex;flex-direction:column}
+.project-main{grid-row:span 2;background:var(--navy);color:white;border:0}
+.project-content{padding:25px 26px}
+.project-main .project-content{padding:31px 32px}
+.project-type{font-weight:700;font-size:.81rem;color:var(--accent)}
+.project-main .project-type{color:#9fddd5}
+.project h3{font-size:1.36rem;letter-spacing:-.025em;line-height:1.55;margin:9px 0}
+.project-main h3{font-size:1.75rem}
+.project p{font-size:.97rem;line-height:1.85;margin:0;color:var(--muted)}
+.project-main p{color:#d0e0e5}
+.project-art{height:215px;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at top right,#34616c 0%,#123643 38%,#112b39 85%);overflow:hidden}
+.flow{display:grid;grid-template-columns:1fr 24px 1fr 24px 1fr;align-items:center;gap:8px;padding:24px;width:100%;max-width:480px;direction:rtl}
+.flow-node{display:grid;place-items:center;height:74px;background:#ffffff0d;color:#d0eeeb;border:1px solid #8bc5c44d;border-radius:12px;font-size:.85rem;font-weight:650;line-height:1.45;text-align:center;padding:6px}
+.flow-node:nth-child(3){background:#67c3b3;color:#102f38;border-color:#87e3d3}
+.flow-link{height:1px;background:#6ab6b2;position:relative}
+.flow-link:after{content:"";position:absolute;left:0;top:-3px;width:6px;height:6px;border:solid #6ab6b2;border-width:0 0 1px 1px;transform:rotate(45deg)}
+details{border-top:1px solid var(--line);margin-top:20px;padding-top:14px}
+.project-main details{border-color:#ffffff25}
+summary{font-size:.92rem;font-weight:700;color:var(--accent);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"−"}
+.project-main summary{color:#9fddd5}
+details p{padding-top:14px}
+.toolset{background:#eaf3f3;padding:60px 0}
+.toolset-grid{display:grid;grid-template-columns:1fr 1.35fr;align-items:center;gap:52px}
+.toolset h2{font-size:clamp(1.75rem,3vw,2.45rem);margin:0;line-height:1.5;letter-spacing:-.04em}
+.toolset p{margin:12px 0 0;color:var(--muted)}
+.tech-list{display:grid;grid-template-columns:repeat(3,1fr);gap:11px;direction:ltr}
+.tech{background:#fff;border:1px solid #d7e7e7;font-weight:700;color:#2c4855;padding:14px 9px;text-align:center;border-radius:10px;font-size:.92rem}
+.contact{padding:70px 0}
+.contact-box{border-radius:24px;background:var(--navy);color:white;display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center;padding:46px 45px;position:relative;overflow:hidden}
+.contact-box:before{content:"";position:absolute;left:-80px;top:-172px;width:410px;height:410px;border:1px solid #ffffff1c;border-radius:50%;box-shadow:0 0 0 48px #ffffff06,0 0 0 96px #ffffff05;pointer-events:none}
+.contact .eyebrow{color:#b3e3db}
+.contact .eyebrow:before{background:#b3e3db}
+.contact p{color:#c9d9de;margin:13px 0 0;max-width:640px;line-height:1.9}
+.contact .btn{position:relative;background:white;color:var(--navy)}
+.contact .btn:hover{background:#c9e9e4}
+.footer{border-top:1px solid var(--line);padding:25px 0;background:#fafcfc;color:var(--muted);font-size:.85rem}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.footer a{color:var(--accent);font-weight:600}
+@media(max-width:980px){.wrap{padding-inline:24px}.hero-grid{gap:30px}.hero-visual{height:420px}nav{gap:16px}.header-inner{gap:18px}.header-cta{display:none}.about-grid{gap:30px}.expertise-card{padding:24px 20px}.section-heading{align-items:start}.project-main h3{font-size:1.55rem}}
+@media(max-width:720px){.wrap{padding-inline:20px}.header-inner{height:68px}.brand strong{font-size:.94rem}.brand small{font-size:.67rem}.mark{width:40px;height:40px}#menu-toggle{display:block}nav{position:absolute;top:68px;left:0;right:0;display:none;padding:14px 20px 20px;background:white;border-bottom:1px solid var(--line);box-shadow:0 8px 15px #1027350c;flex-direction:column;align-items:stretch;gap:3px}nav.open{display:flex}nav a{border-bottom:1px solid #edf1f2;padding:10px 4px}.hero{padding:39px 0 30px}.hero-grid{grid-template-columns:1fr;gap:25px}.hero h1{font-size:clamp(2.45rem,10vw,3.2rem);line-height:1.32;margin-bottom:15px}.hero .lead{font-size:1rem;margin-bottom:20px}.hero-visual{height:350px}.hero-actions .btn{flex:1}.focus-strip{margin-top:26px;gap:12px;padding-top:18px}.focus-strip div{padding-inline-start:8px}.focus-strip strong{font-size:.84rem}.focus-strip span{font-size:.72rem;line-height:1.65;display:block}section{padding:51px 0}.about{padding-top:52px}.about-grid,.section-heading,.toolset-grid{display:block}.about-copy{margin-top:19px;font-size:1rem}.section-heading{margin-bottom:24px}.section-heading p{margin-top:10px;font-size:.96rem}.expertise-grid,.projects-grid{grid-template-columns:1fr;gap:13px}.expertise-card{min-height:auto;padding:24px}.project-main{grid-row:auto}.project-art{height:170px}.flow{padding:16px;gap:5px}.flow-node{height:65px;font-size:.75rem}.project-main .project-content{padding:22px}.project-content{padding:22px}.toolset{padding:46px 0}.tech-list{margin-top:23px;grid-template-columns:repeat(3,1fr);gap:7px}.tech{font-size:.78rem;padding:10px 5px}.contact{padding:45px 0}.contact-box{grid-template-columns:1fr;gap:24px;padding:29px 24px}.contact .btn{justify-self:start}.footer-inner{flex-wrap:wrap;line-height:1.55}}
+@media(max-width:350px){.focus-strip{grid-template-columns:1fr;gap:10px}.hero-actions{display:grid}.hero-visual{height:270px}.visual-caption strong{font-size:1.2rem}.tech-list{grid-template-columns:repeat(2,1fr)}}
+@media print{.site-header,.hero-actions,.hero-visual,.contact,.footer,.project-art{display:none!important}body{font-size:11pt;color:#000;background:white}.wrap{padding:0;max-width:none}.hero,section,.toolset{padding:15px 0;background:white}.hero h1{font-size:30pt}.hero-grid,.about-grid,.toolset-grid,.projects-grid{display:block}.focus-strip{margin-top:15px}.section-heading{margin-bottom:12px;display:block}.section-heading h2,.about h2,.toolset h2{font-size:19pt}.expertise-grid{gap:8px}.expertise-card,.project,.project-main{background:white;color:black;border:1px solid #ccc;break-inside:avoid;margin-bottom:10px;padding:0}.expertise-card{min-height:auto;padding:12px}.project-main p,.project-main .project-type,.project-main summary{color:#304651}.icon{display:none}.project-content,.project-main .project-content{padding:12px}.project h3,.project-main h3{font-size:14pt}.skills{margin-top:6px}.tech-list{gap:5px}.tech{padding:5px}.about-copy p,.hero .lead{margin-bottom:8px}details{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+[hidden]{display:none!important}
+.hero h1 .first-name{color:var(--ink)}
+.footer-links{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.gallery-section{background:var(--light)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery-card{overflow:hidden;background:white;border:1px solid var(--line);border-radius:17px;margin:0}
+.gallery-card img{width:100%;height:240px;object-fit:cover}
+.gallery-card figcaption{padding:12px 16px;color:var(--ink);min-height:52px;white-space:pre-line}
+.contact-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
+.contact-link{display:inline-flex;align-items:center;justify-content:center;padding:9px 15px;border:1px solid #ffffff50;color:white;border-radius:9px;font-size:.9rem;font-weight:650}
+.contact-link:hover{background:#ffffff1c}
+@media(max-width:720px){.gallery-grid{grid-template-columns:1fr 1fr;gap:12px}.gallery-card img{height:160px}.gallery-card figcaption{font-size:.9rem}}
+@media(max-width:410px){.gallery-grid{grid-template-columns:1fr}.gallery-card img{height:220px}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#home" class="brand" aria-label="الرئيسية - حسام الدين مصطفى"><span class="mark" aria-hidden="true">HM</span><span><strong>حسام الدين مصطفى</strong><small>HOSSAMELDIN MOUSTAFA</small></span></a>
+    <button id="menu-toggle" type="button" aria-label="فتح قائمة التنقل" aria-expanded="false" aria-controls="main-nav">☰</button>
+    <nav id="main-nav" aria-label="التنقل الرئيسي">
+      <a href="#about">نبذة عني</a><a href="#expertise">مجالات الخبرة</a><a href="#projects">المشروعات</a><a href="#gallery" id="gallery-nav" hidden>الصور</a><a href="#contact">التواصل</a>
+    </nav>
+    <button type="button" class="btn btn-dark header-cta print-btn">حفظ الملف المهني</button>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">مبرمج وطالب دراسات عليا</div>
+          <h1><span class="first-name">حسام الدين</span><br><span class="last-name">مصطفى</span></h1>
+          <p class="lead">أهتم بتوظيف البرمجة والذكاء الاصطناعي والتحليل المالي في تطوير حلول عملية، تُسهّل فهم البيانات وتحسّن كفاءة الأعمال.</p>
+          <div class="hero-actions">
+            <a class="btn btn-teal" href="#expertise">اكتشف مجالات خبرتي</a>
+            <a class="btn btn-outline" href="#projects">استعرض المشروعات</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo" role="img" aria-label="مكتب مالي حديث يضم حاسوبًا وملفات تحليل مالي"></div>
+          <div class="visual-label">صورة تعبيرية</div>
+          <div class="visual-caption"><strong>حين تلتقي المالية بالتقنية</strong><span>تحليل البيانات · تطوير الأنظمة · الأتمتة</span></div>
+        </div>
+      </div>
+      <div class="focus-strip">
+        <div><strong>المحاسبة والمالية</strong><span>فهم البيانات والإجراءات المالية</span></div>
+        <div><strong>البرمجة والتطوير</strong><span>أنظمة وأدوات رقمية عملية</span></div>
+        <div><strong>البحث والذكاء الاصطناعي</strong><span>تحليل المشكلات وتطوير الحلول</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div><div class="eyebrow">نبذة عني</div><h2>رؤية مالية.<br>وتفكير تقني.</h2></div>
+      <div class="about-copy">
+        <p>أنا حسام الدين مصطفى، مبرمج وطالب دراسات عليا، يجمع اهتمامي المهني بين <strong>المحاسبة والتحليل المالي وتطوير البرمجيات</strong>.</p>
+        <p>أركز على حلول الأعمال التي تربط البيانات بالأنظمة، وتسهم في تبسيط الإجراءات وتحسين جودة المعلومات. ومن اهتماماتي البحثية تطبيقات الذكاء الاصطناعي في مجال كشف الاحتيال المالي لدى الشركات غير المصرفية.</p>
+      </div>
+    </div>
+  </section>
+  <section class="expertise" id="expertise">
+    <div class="wrap">
+      <div class="section-heading"><div><div class="eyebrow">مجالات الخبرة والاهتمام</div><h2>ما أعمل عليه</h2></div><p>مجالات متكاملة تربط احتياجات العمل المالي بالبرمجة والبيانات.</p></div>
+      <div class="expertise-grid">
+        <article class="expertise-card"><div class="icon" aria-hidden="true">≋</div><h3>المحاسبة والتحليل المالي</h3><p>تنظيم البيانات المالية، إعداد المستندات والتقارير، ومراجعة الإجراءات والدليل المحاسبي.</p><div class="skills"><span>Excel</span><span>Financial Data</span></div></article>
+        <article class="expertise-card"><div class="icon" aria-hidden="true">&lt;/&gt;</div><h3>تطوير الأنظمة والبرمجيات</h3><p>تصميم تطبيقات وأدوات برمجية بواجهات عربية، والتعامل مع قواعد البيانات وربط الأنظمة.</p><div class="skills"><span>Python</span><span>JavaScript</span><span>SQL</span></div></article>
+        <article class="expertise-card"><div class="icon" aria-hidden="true">✳</div><h3>الذكاء الاصطناعي والأتمتة</h3><p>دراسة تطبيقات الذكاء الاصطناعي، وتحليل البيانات، وربط أدوات الأتمتة لتبسيط سير العمل.</p><div class="skills"><span>AI</span><span>n8n</span><span>SPSS</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-heading"><div><div class="eyebrow">أعمال ومبادرات</div><h2>مشروعات مختارة</h2></div><p>نماذج من المشروعات والموضوعات التي أعمل عليها، مع توضيح نطاقها وأهدافها.</p></div>
+      <div class="projects-grid">
+        <article class="project project-main">
+          <div class="project-art" aria-label="تصور توضيحي لتدفق البيانات للكشف عن الاحتيال">
+            <div class="flow"><div class="flow-node">بيانات<br>مالية</div><i class="flow-link" aria-hidden="true"></i><div class="flow-node">تحليل<br>ذكي</div><i class="flow-link" aria-hidden="true"></i><div class="flow-node">مراجعة<br>وتقييم</div></div>
+          </div>
+          <div class="project-content"><div class="project-type">بحث وتطوير</div><h3>نظام ذكي للكشف عن الاحتيال المالي</h3><p>بحث يهدف إلى توظيف الذكاء الاصطناعي لكشف مؤشرات الاحتيال المالي في الوقت الفعلي، ضمن نطاق الشركات غير المصرفية.</p><details><summary>تفاصيل المشروع</summary><p>يتناول المشروع تحليل المعاملات، دراسة النماذج المناسبة، وتقييم أساليب الكشف والمراجعة البشرية، باستخدام Python وSQL Server وأدوات التحليل الإحصائي. لا يُعرض هنا كنتيجة بحثية مكتملة.</p></details></div>
+        </article>
+        <article class="project">
+          <div class="project-content"><div class="project-type">تطوير برمجيات</div><h3>NextPDF Pro</h3><p>مشروع تطبيق مستقل مفتوح المصدر للتعامل مع مستندات PDF، يستهدف تجربة استخدام عربية على Windows.</p><details><summary>تفاصيل المشروع</summary><p>يشمل نطاق التطوير معالجة المستندات، وعرضها، والتعرّف الضوئي على النصوص، والتحويل بين الصيغ، وفق ما يتم التحقق منه من الوظائف.</p></details></div>
+        </article>
+        <article class="project">
+          <div class="project-content"><div class="project-type">أتمتة الأعمال</div><h3>ربط الأنظمة وسير العمل</h3><p>مشروعات تهدف إلى دمج الأدوات الرقمية وقواعد البيانات وتبسيط العمليات الإدارية.</p><details><summary>تفاصيل المشروع</summary><p>توظيف أدوات مثل n8n وSupabase لتطوير تدفقات عمل تدعم إدارة البيانات والتكامل بين الأنظمة، مع مراعاة حماية المعلومات.</p></details></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="toolset" aria-labelledby="toolset-title">
+    <div class="wrap toolset-grid"><div><div class="eyebrow">التقنيات والأدوات</div><h2 id="toolset-title">أدوات أستخدمها وأعمل على تطوير مهاراتي فيها</h2><p>بيئات التطوير والبيانات والتحليل والأتمتة.</p></div><div class="tech-list" aria-label="التقنيات"><div class="tech">Python</div><div class="tech">JavaScript</div><div class="tech">SQL Server</div><div class="tech">SQLite</div><div class="tech">Supabase</div><div class="tech">n8n</div><div class="tech">Excel</div><div class="tech">IBM SPSS</div><div class="tech">Docker</div></div></div>
+  </section>
+
+  <section class="gallery-section" id="gallery" hidden><div class="wrap"><div class="section-heading"><div><div class="eyebrow">معرض الصور</div><h2>صور من أعمالي</h2></div></div><div class="gallery-grid" id="gallery-grid"></div></div></section><section class="contact" id="contact">
+    <div class="wrap"><div class="contact-box"><div><div class="eyebrow">التواصل المهني</div><h2>لنتشارك الأفكار والخبرات.</h2><p>أرحب بالتواصل بشأن المحاسبة والتقنية والبحث العلمي. ستُضاف بيانات الاتصال المهنية بعد اعتمادها.</p><div id="contact-links" class="contact-links"></div></div><button type="button" class="btn print-btn">حفظ الملف المهني بصيغة PDF</button></div></div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span>© 2026 حسام الدين مصطفى</span><div class="footer-links"><a href="editor.html">محرر الموقع</a><a href="#home">العودة إلى أعلى الصفحة</a></div></div></footer>
+<script>
+const toggle=document.querySelector('#menu-toggle'),nav=document.querySelector('#main-nav');
+toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!open));toggle.setAttribute('aria-label',open?'فتح قائمة التنقل':'إغلاق قائمة التنقل');toggle.textContent=open?'☰':'×';nav.classList.toggle('open',!open)});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','فتح قائمة التنقل');toggle.textContent='☰';nav.classList.remove('open')}));
+document.querySelectorAll('.print-btn').forEach(btn=>btn.addEventListener('click',()=>window.print()));
+if('IntersectionObserver' in window){
+const links=[...nav.querySelectorAll('a')];const sections=links.map(a=>document.querySelector(a.getAttribute('href')));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(link=>link.classList.toggle('active',link.hash==='#'+entry.target.id))}}),{rootMargin:'-24% 0px -55% 0px'});
+sections.forEach(s=>observer.observe(s));
+}
+</script>
+</body>
+</html>
+
