@@ -363,5 +363,305 @@
     "repo3Description",
     ".repo-card:nth-child(3) p",
     900
+  ],
+  [
+    "expertise4Title",
+    ".expertise-card:nth-child(4) h3",
+    140
+  ],
+  [
+    "expertise4Description",
+    ".expertise-card:nth-child(4) p",
+    800
+  ],
+  [
+    "expertise4Skill1",
+    ".expertise-card:nth-child(4) .skills span:nth-child(1)",
+    70
+  ],
+  [
+    "expertise4Skill2",
+    ".expertise-card:nth-child(4) .skills span:nth-child(2)",
+    70
+  ],
+  [
+    "expertise5Title",
+    ".expertise-card:nth-child(5) h3",
+    140
+  ],
+  [
+    "expertise5Description",
+    ".expertise-card:nth-child(5) p",
+    800
+  ],
+  [
+    "expertise5Skill1",
+    ".expertise-card:nth-child(5) .skills span:nth-child(1)",
+    70
+  ],
+  [
+    "expertise5Skill2",
+    ".expertise-card:nth-child(5) .skills span:nth-child(2)",
+    70
+  ],
+  [
+    "expertise5Skill3",
+    ".expertise-card:nth-child(5) .skills span:nth-child(3)",
+    70
+  ],
+  [
+    "expertise6Title",
+    ".expertise-card:nth-child(6) h3",
+    140
+  ],
+  [
+    "expertise6Description",
+    ".expertise-card:nth-child(6) p",
+    800
+  ],
+  [
+    "expertise6Skill1",
+    ".expertise-card:nth-child(6) .skills span:nth-child(1)",
+    70
+  ],
+  [
+    "expertise6Skill2",
+    ".expertise-card:nth-child(6) .skills span:nth-child(2)",
+    70
+  ],
+  [
+    "expertise6Skill3",
+    ".expertise-card:nth-child(6) .skills span:nth-child(3)",
+    70
+  ],
+  [
+    "careerTitle",
+    "#career-title",
+    180
+  ],
+  [
+    "careerIntro",
+    "#career > .wrap > .section-heading p",
+    400
+  ],
+  [
+    "career1Period",
+    ".career-item:nth-child(1) .career-period span",
+    100
+  ],
+  [
+    "career1Title",
+    ".career-item:nth-child(1) h3",
+    200
+  ],
+  [
+    "career1Company",
+    ".career-item:nth-child(1) .career-company",
+    250
+  ],
+  [
+    "career1Duty1",
+    ".career-item:nth-child(1) li:nth-child(1)",
+    500
+  ],
+  [
+    "career1Duty2",
+    ".career-item:nth-child(1) li:nth-child(2)",
+    500
+  ],
+  [
+    "career1Duty3",
+    ".career-item:nth-child(1) li:nth-child(3)",
+    500
+  ],
+  [
+    "career1Duty4",
+    ".career-item:nth-child(1) li:nth-child(4)",
+    500
+  ],
+  [
+    "career2Period",
+    ".career-item:nth-child(2) .career-period span",
+    100
+  ],
+  [
+    "career2Title",
+    ".career-item:nth-child(2) h3",
+    200
+  ],
+  [
+    "career2Company",
+    ".career-item:nth-child(2) .career-company",
+    250
+  ],
+  [
+    "career2Duty1",
+    ".career-item:nth-child(2) li:nth-child(1)",
+    500
+  ],
+  [
+    "career2Duty2",
+    ".career-item:nth-child(2) li:nth-child(2)",
+    500
+  ],
+  [
+    "career2Duty3",
+    ".career-item:nth-child(2) li:nth-child(3)",
+    500
+  ],
+  [
+    "career2Duty4",
+    ".career-item:nth-child(2) li:nth-child(4)",
+    500
+  ],
+  [
+    "career3Period",
+    ".career-item:nth-child(3) .career-period span",
+    100
+  ],
+  [
+    "career3Title",
+    ".career-item:nth-child(3) h3",
+    200
+  ],
+  [
+    "career3Company",
+    ".career-item:nth-child(3) .career-company",
+    250
+  ],
+  [
+    "career3Duty1",
+    ".career-item:nth-child(3) li:nth-child(1)",
+    500
+  ],
+  [
+    "career3Duty2",
+    ".career-item:nth-child(3) li:nth-child(2)",
+    500
+  ],
+  [
+    "career3Duty3",
+    ".career-item:nth-child(3) li:nth-child(3)",
+    500
+  ],
+  [
+    "educationTitle",
+    "#education h2",
+    180
+  ],
+  [
+    "credential1Title",
+    ".credential-card:nth-child(1) h3",
+    180
+  ],
+  [
+    "credential1Entry1Title",
+    ".credential-card:nth-child(1) .credential-entry:nth-of-type(1) h4",
+    220
+  ],
+  [
+    "credential1Entry1Description",
+    ".credential-card:nth-child(1) .credential-entry:nth-of-type(1) p",
+    250
+  ],
+  [
+    "credential1Entry2Title",
+    ".credential-card:nth-child(1) .credential-entry:nth-of-type(2) h4",
+    220
+  ],
+  [
+    "credential1Entry2Description",
+    ".credential-card:nth-child(1) .credential-entry:nth-of-type(2) p",
+    250
+  ],
+  [
+    "credential2Title",
+    ".credential-card:nth-child(2) h3",
+    180
+  ],
+  [
+    "credential2Entry1Title",
+    ".credential-card:nth-child(2) .credential-entry:nth-of-type(1) h4",
+    220
+  ],
+  [
+    "credential2Entry1Description",
+    ".credential-card:nth-child(2) .credential-entry:nth-of-type(1) p",
+    250
+  ],
+  [
+    "credential2Entry2Title",
+    ".credential-card:nth-child(2) .credential-entry:nth-of-type(2) h4",
+    220
+  ],
+  [
+    "credential2Entry2Description",
+    ".credential-card:nth-child(2) .credential-entry:nth-of-type(2) p",
+    250
+  ],
+  [
+    "credential2Entry3Title",
+    ".credential-card:nth-child(2) .credential-entry:nth-of-type(3) h4",
+    220
+  ],
+  [
+    "credential2Entry3Description",
+    ".credential-card:nth-child(2) .credential-entry:nth-of-type(3) p",
+    250
+  ],
+  [
+    "credential3Title",
+    ".credential-card:nth-child(3) h3",
+    180
+  ],
+  [
+    "credential3Entry1Title",
+    ".credential-card:nth-child(3) .credential-entry:nth-of-type(1) h4",
+    220
+  ],
+  [
+    "credential3Entry1Description",
+    ".credential-card:nth-child(3) .credential-entry:nth-of-type(1) p",
+    250
+  ],
+  [
+    "credential3Entry2Title",
+    ".credential-card:nth-child(3) .credential-entry:nth-of-type(2) h4",
+    220
+  ],
+  [
+    "credential3Entry2Description",
+    ".credential-card:nth-child(3) .credential-entry:nth-of-type(2) p",
+    250
+  ],
+  [
+    "tool10",
+    ".tech-list .tech:nth-child(10)",
+    70
+  ],
+  [
+    "tool11",
+    ".tech-list .tech:nth-child(11)",
+    70
+  ],
+  [
+    "tool12",
+    ".tech-list .tech:nth-child(12)",
+    70
+  ],
+  [
+    "tool13",
+    ".tech-list .tech:nth-child(13)",
+    70
+  ],
+  [
+    "tool14",
+    ".tech-list .tech:nth-child(14)",
+    70
+  ],
+  [
+    "tool15",
+    ".tech-list .tech:nth-child(15)",
+    70
   ]
 ]
