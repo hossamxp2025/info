@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102735">
-<meta name="description" content="الملف المهني لحسام الدين مصطفى — البرمجة، الدراسات العليا، المحاسبة، التحليل المالي وأتمتة الأعمال.">
+<meta name="description" content="الملف المهني لحسام الدين مصطفى — محاسب بخبرة تتجاوز عشر سنوات في الحسابات البنكية والمحاسبة العامة وأنظمة ERP والامتثال الضريبي، ومطور برمجيات وطالب دراسات عليا في الذكاء الاصطناعي.">
 <title>حسام الدين مصطفى | الملف المهني</title>
 <script>(function(){var theme;try{theme=localStorage.getItem('hossam-theme')}catch(e){}if(theme!=='dark'&&theme!=='light'){theme=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=theme})();</script>
 <style>
@@ -181,6 +181,31 @@ html[data-theme="dark"] #menu-toggle{color:var(--ink)}
 @media print{.theme-toggle{display:none!important}html[data-theme="dark"] body{background:white;color:black}html[data-theme="dark"] .hero,html[data-theme="dark"] .about,html[data-theme="dark"] .expertise,html[data-theme="dark"] #projects,html[data-theme="dark"] .toolset{background:white;color:black}html[data-theme="dark"] .hero .lead,html[data-theme="dark"] .about-copy,html[data-theme="dark"] .section-heading p{color:#32424b}html[data-theme="dark"] .expertise-card,html[data-theme="dark"] .project,html[data-theme="dark"] .repo-card,html[data-theme="dark"] .tech{background:white;color:#102735;border-color:#b9c4c7}html[data-theme="dark"] .project p,html[data-theme="dark"] .repo-card p,html[data-theme="dark"] .expertise-card p,html[data-theme="dark"] .toolset p{color:#3e4b52}html[data-theme="dark"] .project-type,html[data-theme="dark"] .eyebrow,html[data-theme="dark"] .hero-affiliation a,html[data-theme="dark"] .hero h1 .last-name{color:#087f79}}
 
 @media print{:root[data-theme="dark"]{--ink:#102735;--navy:#102c3a;--muted:#526774;--light:#f5f7f8;--paper:#fff;--line:#dce5e8;--accent:#087f79;color-scheme:light}}
+
+/* Professional experience and qualifications */
+.career{background:var(--paper)}
+.career-timeline{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--paper)}
+.career-item{display:grid;grid-template-columns:210px minmax(0,1fr);gap:24px;padding:29px 32px;border-bottom:1px solid var(--line)}
+.career-item:last-child{border-bottom:0}
+.career-period{align-self:start;color:var(--accent);font-weight:750;font-size:.95rem;border-inline-start:3px solid var(--accent);padding-inline-start:14px;line-height:1.75}
+.career-content h3{font-size:1.34rem;line-height:1.55;margin:0;color:var(--ink);letter-spacing:-.025em}
+.career-company{font-size:.94rem;color:var(--muted);font-weight:600;margin:4px 0 12px}
+.career-duties{padding-inline-start:22px;margin:0;color:var(--muted);font-size:.96rem;line-height:1.9}
+.career-duties li+li{margin-top:3px}
+.career-duties li::marker{color:var(--accent)}
+.credentials{margin-top:56px}
+.credentials .section-heading{margin-bottom:23px}
+.credential-grid{display:grid;grid-template-columns:1fr 1.2fr .72fr;gap:18px;align-items:stretch}
+.credential-card{padding:23px;background:var(--light);border:1px solid var(--line);border-radius:18px}
+.credential-card h3{font-size:1.18rem;line-height:1.55;margin:0 0 17px;color:var(--ink)}
+.credential-entry+.credential-entry{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.credential-entry h4{margin:0;font-size:1rem;line-height:1.75;font-weight:700}
+.credential-entry p{margin:4px 0 0;font-size:.87rem;color:var(--muted);line-height:1.8}
+@media(min-width:981px){nav{gap:16px}.header-inner{gap:16px}.header-cta{padding:12px 15px}.brand small{font-size:.68rem}}
+@media(max-width:1120px) and (min-width:981px){.header-cta{display:none}.theme-toggle span{display:none}}
+@media(max-width:720px){.career-item{grid-template-columns:1fr;padding:21px;gap:10px}.career-content h3{font-size:1.18rem}.career-period{font-size:.89rem}.career-company{margin:4px 0 10px}.career-duties{font-size:.93rem}.credentials{margin-top:38px}.credential-grid{grid-template-columns:1fr;gap:13px}.credential-card{padding:20px}}
+@media print{.career{padding:15px 0;background:white}.career-timeline{border:0}.career-item{display:block;padding:10px 0;break-inside:avoid;border-color:#ccc}.career-period{margin-bottom:5px}.career-content h3{font-size:13pt}.career-company,.career-duties{font-size:10pt}.credentials{margin-top:15px}.credential-grid{grid-template-columns:1fr 1fr 1fr;gap:8px}.credential-card{padding:10px;background:white;border-color:#ccc;break-inside:avoid}.credential-card h3{font-size:12pt}.credential-entry h4,.credential-entry p{font-size:10pt}}
+@media (min-width:721px) and (max-width:900px){#menu-toggle{display:block}.header-inner{height:68px;gap:12px}nav{position:absolute;top:68px;left:0;right:0;display:none;padding:14px 24px 20px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 8px 15px #1027350c;flex-direction:column;align-items:stretch;gap:3px}nav.open{display:flex}nav a{border-bottom:1px solid var(--line);padding:10px 4px}}
 </style>
 </head>
 <body>
@@ -189,7 +214,7 @@ html[data-theme="dark"] #menu-toggle{color:var(--ink)}
     <a href="#home" class="brand" aria-label="الرئيسية - حسام الدين مصطفى"><span class="mark" aria-hidden="true">HM</span><span><strong style="white-space: pre-line;">حسام الدين مصطفى</strong><small style="white-space: pre-line;">HOSSAMELDIN MOUSTAFA</small></span></a>
     <button id="menu-toggle" type="button" aria-label="فتح قائمة التنقل" aria-expanded="false" aria-controls="main-nav">☰</button>
     <nav id="main-nav" aria-label="التنقل الرئيسي">
-      <a href="#about">نبذة عني</a><a href="#expertise">مجالات الخبرة</a><a href="#projects">المشروعات</a><a href="#gallery" id="gallery-nav" hidden="">الصور</a><a href="#contact">التواصل</a>
+      <a href="#about">نبذة عني</a><a href="#expertise">مجالات الخبرة</a><a href="#career">المسيرة المهنية</a><a href="#projects">المشروعات</a><a href="#gallery" id="gallery-nav" hidden="">الصور</a><a href="#contact">التواصل</a>
     </nav>
     <div class="header-actions"><button type="button" class="theme-toggle" id="theme-toggle" title="تفعيل الوضع الليلي" aria-label="تفعيل الوضع الليلي" aria-pressed="false"><svg class="theme-icon moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.1A9 9 0 0 1 10.9 3.1a9 9 0 1 0 10 10Z"></path></svg><svg class="theme-icon sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path></svg><span id="theme-label">الوضع الليلي</span></button><button type="button" class="btn btn-dark header-cta print-btn">حفظ الملف المهني</button></div>
   </div>
@@ -199,9 +224,9 @@ html[data-theme="dark"] #menu-toggle{color:var(--ink)}
     <div class="wrap">
       <div class="hero-grid">
         <div>
-          <div class="eyebrow" style="white-space: pre-line;">مبرمج وطالب دراسات عليا</div>
+          <div class="eyebrow" style="white-space: pre-line;">محاسب متخصص في الحسابات البنكية وأنظمة ERP | مطور برمجيات</div>
           <h1><span class="first-name" style="white-space: pre-line;">حسام الدين</span><br><span class="last-name" style="white-space: pre-line;">مصطفى</span></h1>
-          <p class="lead" style="white-space: pre-line;">أهتم بتوظيف البرمجة والذكاء الاصطناعي والتحليل المالي في تطوير حلول عملية، تُسهّل فهم البيانات وتحسّن كفاءة الأعمال.</p>
+          <p class="lead" style="white-space: pre-line;">أمتلك خبرة عملية تتجاوز عشر سنوات في المحاسبة العامة والحسابات البنكية والتسويات والامتثال الضريبي. أجمع بين العمل المالي والبرمجة، وأتابع دراستي في برمجة الذكاء الاصطناعي لتطوير حلول عملية تدعم كفاءة الأعمال.</p>
           <p class="hero-affiliation"><a href="https://fuaiag.com/" target="_blank" rel="noopener noreferrer" style="white-space: pre-line;">Next Ai Agent – Future Ai Agent</a><span>الموقع الإلكتروني</span></p><div class="hero-actions">
             <a class="btn btn-teal" href="#expertise">اكتشف مجالات خبرتي</a>
             <a class="btn btn-outline" href="#projects">استعرض المشروعات</a>
@@ -214,7 +239,7 @@ html[data-theme="dark"] #menu-toggle{color:var(--ink)}
         </div>
       </div>
       <div class="focus-strip">
-        <div><strong style="white-space: pre-line;">المحاسبة والمالية</strong><span style="white-space: pre-line;">فهم البيانات والإجراءات المالية</span></div>
+        <div><strong style="white-space: pre-line;">المحاسبة والمالية</strong><span style="white-space: pre-line;">خبرة تزيد على عشر سنوات في الحسابات</span></div>
         <div><strong style="white-space: pre-line;">البرمجة والتطوير</strong><span style="white-space: pre-line;">أنظمة وأدوات رقمية عملية</span></div>
         <div><strong style="white-space: pre-line;">البحث والذكاء الاصطناعي</strong><span style="white-space: pre-line;">تحليل المشكلات وتطوير الحلول</span></div>
       </div>
@@ -225,18 +250,40 @@ html[data-theme="dark"] #menu-toggle{color:var(--ink)}
     <div class="wrap about-grid">
       <div><div class="eyebrow">نبذة عني</div><h2 style="white-space: pre-line;">رؤية مالية.<br>وتفكير تقني.</h2></div>
       <div class="about-copy">
-        <p style="white-space: pre-line;">أنا حسام الدين مصطفى، مبرمج وطالب دراسات عليا، يجمع اهتمامي المهني بين <strong>المحاسبة والتحليل المالي وتطوير البرمجيات</strong>.</p>
-        <p style="white-space: pre-line;">أركز على حلول الأعمال التي تربط البيانات بالأنظمة، وتسهم في تبسيط الإجراءات وتحسين جودة المعلومات. ومن اهتماماتي البحثية تطبيقات الذكاء الاصطناعي في مجال كشف الاحتيال المالي لدى الشركات غير المصرفية.</p>
+        <p style="white-space: pre-line;">أنا حسام الدين مصطفى، محاسب ومطور برمجيات، متخصص في <strong>الحسابات البنكية، المحاسبة العامة، وتسويات الحسابات باستخدام أنظمة ERP</strong>. لدي خبرة في إعداد التقارير المالية والإقفالات الشهرية، وضريبة القيمة المضافة، والفوترة الإلكترونية، والامتثال لمتطلبات هيئة الزكاة والضريبة والجمارك.</p>
+        <p style="white-space: pre-line;">تجمع مسيرتي بين الخبرة المحاسبية في القطاعين التجاري والتعليمي وخلفية في البرمجة وصيانة الأنظمة التقنية. أواصل حاليًا دراسة برنامج ماجستير في برمجة الذكاء الاصطناعي، وأهتم بتوظيفه في التحليل المالي وأتمتة الأعمال، ومن اهتماماتي البحثية كشف الاحتيال المالي في الشركات غير المصرفية.</p>
       </div>
     </div>
   </section>
   <section class="expertise" id="expertise">
     <div class="wrap">
-      <div class="section-heading"><div><div class="eyebrow">مجالات الخبرة والاهتمام</div><h2 style="white-space: pre-line;">ما أعمل عليه</h2></div><p style="white-space: pre-line;">مجالات متكاملة تربط احتياجات العمل المالي بالبرمجة والبيانات.</p></div>
+      <div class="section-heading"><div><div class="eyebrow">مجالات الخبرة والاهتمام</div><h2 style="white-space: pre-line;">ما أعمل عليه</h2></div><p style="white-space: pre-line;">خبرة عملية في المحاسبة والعمليات البنكية والامتثال، إلى جانب تطوير الأنظمة والذكاء الاصطناعي.</p></div>
       <div class="expertise-grid">
-        <article class="expertise-card"><div class="icon" aria-hidden="true">≋</div><h3 style="white-space: pre-line;">المحاسبة والتحليل المالي</h3><p style="white-space: pre-line;">تنظيم البيانات المالية، إعداد المستندات والتقارير، ومراجعة الإجراءات والدليل المحاسبي.</p><div class="skills"><span style="white-space: pre-line;">Excel</span><span style="white-space: pre-line;">Financial Data</span></div></article>
+        <article class="expertise-card"><div class="icon" aria-hidden="true">≋</div><h3 style="white-space: pre-line;">المحاسبة والتحليل المالي</h3><p style="white-space: pre-line;">إعداد التقارير المالية الدورية، مراجعة القيود اليومية، تصميم شجرة الحسابات، ومتابعة الإقفالات الشهرية.</p><div class="skills"><span style="white-space: pre-line;">Excel</span><span style="white-space: pre-line;">Financial Reporting</span></div></article>
         <article class="expertise-card"><div class="icon" aria-hidden="true">&lt;/&gt;</div><h3 style="white-space: pre-line;">تطوير الأنظمة والبرمجيات</h3><p style="white-space: pre-line;">تصميم تطبيقات وأدوات برمجية بواجهات عربية، والتعامل مع قواعد البيانات وربط الأنظمة.</p><div class="skills"><span style="white-space: pre-line;">Python</span><span style="white-space: pre-line;">JavaScript</span><span style="white-space: pre-line;">SQL</span></div></article>
         <article class="expertise-card"><div class="icon" aria-hidden="true">✳</div><h3 style="white-space: pre-line;">الذكاء الاصطناعي والأتمتة</h3><p style="white-space: pre-line;">دراسة تطبيقات الذكاء الاصطناعي، وتحليل البيانات، وربط أدوات الأتمتة لتبسيط سير العمل.</p><div class="skills"><span style="white-space: pre-line;">AI</span><span style="white-space: pre-line;">n8n</span><span style="white-space: pre-line;">SPSS</span></div></article>
+        <article class="expertise-card"><div class="icon" aria-hidden="true">≋</div><h3>الحسابات والتسويات البنكية</h3><p>متابعة الحسابات والتعاملات البنكية والتحويلات، إعداد قيود التسويات، تحليل كشوف الحسابات ومراجعة الانحرافات.</p><div class="skills"><span>Bank Reconciliation</span><span>Cash Flow</span></div></article>
+        <article class="expertise-card"><div class="icon" aria-hidden="true">%</div><h3>الزكاة والضرائب والفوترة الإلكترونية</h3><p>تسويات ضريبة القيمة المضافة وإعداد الإقرارات الزكوية والضريبية، ومتابعة الفوترة الإلكترونية عبر منصة فاتورة ومتطلبات ZATCA.</p><div class="skills"><span>VAT</span><span>ZATCA</span><span>Fatoora</span></div></article>
+        <article class="expertise-card"><div class="icon" aria-hidden="true">▦</div><h3>أنظمة تخطيط موارد المؤسسات</h3><p>إعداد شجرة الحسابات ومراجعة قيود الفروع، تحليل الأخطاء وتصحيحها وتدقيق دورة العمل المحاسبي على أنظمة ERP.</p><div class="skills"><span>ERP</span><span>QuickBooks</span><span>Focus9</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="career" id="career" aria-labelledby="career-title">
+    <div class="wrap">
+      <div class="section-heading"><div><h2 id="career-title">المسيرة المهنية</h2></div><p>خبرة تجمع بين المحاسبة في القطاعين التجاري والتعليمي، وإدارة الخدمات التقنية وتطوير الأنظمة.</p></div>
+      <div class="career-timeline">
+        <article class="career-item"><div class="career-period"><span>2021 – حتى الآن</span></div><div class="career-content"><h3>محاسب العلاقات البنكية والفروع والحسابات</h3><p class="career-company">شركة الفاخرة للخياطة الرجالية (مساهمة) · الرياض، السعودية</p><ul class="career-duties"><li>إدارة التعاملات اليومية والعلاقات مع البنوك ومتابعة التحويلات والمنصات البنكية لدعم التدفقات المالية.</li><li>مراجعة قيود الفروع وتحليل الأخطاء المحاسبية وتصحيحها على نظام ERP.</li><li>إعداد التسويات البنكية، ومراجعة كشوف الحسابات، والتقارير المالية والإقفالات الشهرية.</li><li>تنفيذ تسويات ضريبة القيمة المضافة ورفع الإقرارات، ومتابعة الفوترة الإلكترونية والامتثال لمتطلبات هيئة الزكاة والضريبة والجمارك.</li></ul></div></article>
+        <article class="career-item"><div class="career-period"><span>2016 – 2019</span></div><div class="career-content"><h3>محاسب عام ورئيس حسابات</h3><p class="career-company">شركة العرب التعليمية · المملكة العربية السعودية</p><ul class="career-duties"><li>إدارة المعالجات المحاسبية اليومية ومراجعة القيود ودورة العمل على نظام ERP.</li><li>إعداد التقارير للإدارة العليا وإدارة التحويلات والتسويات البنكية.</li><li>متابعة العقود والرواتب والمستحقات والعُهد والأعمال الإدارية المرتبطة بالحسابات.</li><li>التعامل مع المنصات الحكومية وتجهيز الملفات المالية لأغراض الاعتماد والتدقيق الخارجي.</li></ul></div></article>
+        <article class="career-item"><div class="career-period"><span>2006 – 2015</span></div><div class="career-content"><h3>صاحب عمل – مركز خدمات تقنية</h3><p class="career-company">مركز أمريكان سوفت للكمبيوتر · الإسكندرية، مصر</p><ul class="career-duties"><li>إدارة مركز لخدمات البرمجيات والأجهزة ومتابعة جودة العمليات الفنية.</li><li>تقديم حلول صيانة الحاسب الآلي وتنصيب البرمجيات ومعالجة الأعطال.</li><li>إدارة علاقات العملاء والموردين وتوزيع المهام ومتابعة سير العمل.</li></ul></div></article>
+      </div>
+      <div class="credentials" id="education">
+        <div class="section-heading"><h2>المؤهلات والتطوير المهني</h2></div>
+        <div class="credential-grid">
+          <article class="credential-card"><h3>المؤهل العلمي والدراسة الحالية</h3><div class="credential-entry"><h4>برنامج ماجستير برمجة الذكاء الاصطناعي</h4><p>قيد الدراسة حاليًا</p></div><div class="credential-entry"><h4>بكالوريوس تجارة – إدارة الأعمال (BBA)</h4><p>الإسكندرية، مصر · 2012</p></div></article>
+          <article class="credential-card"><h3>الدورات التدريبية</h3><div class="credential-entry"><h4>دورة مكثفة لتعلّم Python</h4><p>Google · أكتوبر 2025</p></div><div class="credential-entry"><h4>مقدمة في الذكاء الاصطناعي التوليدي</h4><p>Google · أكتوبر 2025</p></div><div class="credential-entry"><h4>إعداد المحاسبين الماليين ومحاسبة التكاليف</h4><p>مركز القادة لإعداد المحاسبين الماليين · يونيو 2016</p></div></article>
+          <article class="credential-card language-card"><h3>اللغات</h3><div class="credential-entry"><h4>العربية</h4><p>اللغة الأم</p></div><div class="credential-entry"><h4>الإنجليزية</h4><p>جيدة</p></div></article>
+        </div>
       </div>
     </div>
   </section>
@@ -263,7 +310,7 @@ html[data-theme="dark"] #menu-toggle{color:var(--ink)}
   </section>
 
   <section class="toolset" aria-labelledby="toolset-title">
-    <div class="wrap toolset-grid"><div><div class="eyebrow">التقنيات والأدوات</div><h2 id="toolset-title" style="white-space: pre-line;">أدوات أستخدمها وأعمل على تطوير مهاراتي فيها</h2><p style="white-space: pre-line;">بيئات التطوير والبيانات والتحليل والأتمتة.</p></div><div class="tech-list" aria-label="التقنيات"><div class="tech" style="white-space: pre-line;">Python</div><div class="tech" style="white-space: pre-line;">JavaScript</div><div class="tech" style="white-space: pre-line;">SQL Server</div><div class="tech" style="white-space: pre-line;">SQLite</div><div class="tech" style="white-space: pre-line;">Supabase</div><div class="tech" style="white-space: pre-line;">n8n</div><div class="tech" style="white-space: pre-line;">Excel</div><div class="tech" style="white-space: pre-line;">IBM SPSS</div><div class="tech" style="white-space: pre-line;">Docker</div></div></div>
+    <div class="wrap toolset-grid"><div><div class="eyebrow">التقنيات والأدوات</div><h2 id="toolset-title" style="white-space: pre-line;">أدوات أستخدمها وأعمل على تطوير مهاراتي فيها</h2><p style="white-space: pre-line;">أنظمة المحاسبة وإدارة الموارد، وأدوات البرمجة وتحليل البيانات والأتمتة.</p></div><div class="tech-list" aria-label="التقنيات"><div class="tech" style="white-space: pre-line;">Python</div><div class="tech" style="white-space: pre-line;">JavaScript</div><div class="tech" style="white-space: pre-line;">SQL Server</div><div class="tech" style="white-space: pre-line;">SQLite</div><div class="tech" style="white-space: pre-line;">Supabase</div><div class="tech" style="white-space: pre-line;">n8n</div><div class="tech" style="white-space: pre-line;">Excel</div><div class="tech" style="white-space: pre-line;">IBM SPSS</div><div class="tech" style="white-space: pre-line;">Docker</div><div class="tech" dir="auto">QuickBooks</div><div class="tech" dir="auto">Focus9</div><div class="tech" dir="auto">سماك</div><div class="tech" dir="auto">سمارت ليف</div><div class="tech" dir="auto">ERP</div><div class="tech" dir="auto">Fatoora</div></div></div>
   </section>
 
   <section class="gallery-section" id="gallery" hidden=""><div class="wrap"><div class="section-heading"><div><div class="eyebrow">معرض الصور</div><h2 style="white-space: pre-line;">صور من أعمالي</h2></div></div><div class="gallery-grid" id="gallery-grid"></div></div></section><section class="contact" id="contact">
